@@ -14,3 +14,4 @@ Change the position or the voltage value to move the actuator accordingly. The p
 ### Program
 Connect the P-840.20 through the menubar and run the autozero function after connection has been established.    
 Change the various parameters to create the wanted movement protocol. The plot documents the movement of the acuator.
+![PiezoApp](https://github.com/christianhermann/PiezoActuator/assets/89738195/6e12e89b-6663-4bfd-87d3-dcf15d6ee65e)
